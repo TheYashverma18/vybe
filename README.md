@@ -70,14 +70,6 @@ New here? Read pages 1 and 2 first. Everything else builds on them.
 | Notifications | Web Push and a service worker |
 | Mobile | Capacitor (Android) |
 
-## A few words used throughout
-
-- **Row-level security**: rules attached to a database table that decide, row by row, what the signed-in person may read, add, change or delete.
-- **Trigger**: something the database does by itself when a row is added or changed, such as "when someone likes a post, add 1 to its like count and notify the author".
-- **Realtime**: Supabase's feature that sends database changes to connected apps as they happen.
-- **Server function**: a function the app calls like any other, but that runs on the server, where secret keys live.
-- **Service worker**: a small script the browser keeps running for an app, even when its page is closed. It shows push notifications.
-
 ## Copyright
 
 Copyright (c) 2026 Yash Verma. All rights reserved. You're welcome to read these pages and link to them. Copying, republishing or reusing the text and diagrams needs written permission. See [LICENSE](LICENSE).
